@@ -32,11 +32,11 @@ h2 {
 
 h1 {
   font-size: 46px;
-  color: #3a2415;
-  text-decoration-color: #d99a2b;
-  text-align: center;
-  text-transform: capitalize;
-  margin-top: 8px;
+   color: #3a2415;
+   text-decoration-color: #d99a2b;
+
+   text-transform: capitalize;
+   margin-top: 8px;
 }
 
 h2 {
@@ -51,8 +51,8 @@ h2 {
 }
 
 .Preparacion {
-  color: #1f5f8b;
-  text-decoration-color: #1f5f8b;
+  color: #9a5b0c;
+  text-decoration-color: #9a5b0c;
 }
 
 
@@ -64,10 +64,11 @@ ul {
   border-radius: 8px;
 }
 
-ol {
-  font-size: 18px;
-  text-align: justify;
-  padding-left: 28px;
+ol {  font-size: 19px;
+  text-align: left;
+  background-color: #fdeccd;
+  padding: 16px 16px 16px 44px;
+  border-radius: 8px;
 }
 
 ol li {
@@ -123,4 +124,62 @@ a:hover {
 body > a {
   display: block;
   text-align: center;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.logoymas {
+  width: 50px;
+  height: 50px;
+  margin: 0;
+  border-width: 3px;
+  flex-shrink: 0;
+  border-radius: 50%
+}
+
+
+
+  header > img.logoymas:first-child {
+    width: 80px;
+    height: 80px; 
+  }
+  .redessociales {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-left: auto;
+  }
+
+
+
+  footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  flex-wrap: wrap;               /* en pantallas angostas baja a otra línea */
+  margin-top: 32px;
+   background-color:#d9ecf7;
+ padding: 24px;
+ border-radius: 12px;
+
+}
+
+footer iframe {
+  flex: 1 1 320px;               /* el mapa ocupa el espacio libre */
+  width: auto;
+  min-width: 0;
+  height: 300px;
+  margin: 0;
+}
+
+.redes.sociales {
+  display: flex;
+  align-items: center;
+  gap: 12px;                     /* separación entre los íconos */
 }
