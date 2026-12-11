@@ -4,18 +4,17 @@
     <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Medialunas</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
     <link rel="stylesheet" href="./css/estilospag1.2.css">
   </head>
+
   <body>
 
-
-
-<header>
+<header id="inicio">
 
   <img class="logoymas" src="imagenes/logod.jpg" alt="no disponible">
 
-  <h1 class="titulo">medialunas de manteca</h1>
-
+  <h1 class="titulo1">medialunas de manteca</h1>
 
   <a target="_blank" href="https://www.instagram.com/?utm_source=pwa_homescreen&__pwa=1"> <img class="logoymas" src="imagenes/733312751865693445.jpg" alt="no disponible"></a>
   <a target="_blank" href="https://www.facebook.com/?locale=es_LA"> <img class="logoymas" src="imagenes/Facebook.jpg" alt="no disponible"> </a>
@@ -26,12 +25,16 @@
 
 <nav>
   <a target="_blank" class="contacto" href="contacto.html"> <button type="button" name="button">Contacto</button> </a>
-  <a href="#section1"> <button type="button" name="button">Ingredientes</button> </a>
-  <a href="#section2"> <button type="button" name="button">Preparacion</button> </a>
-   <a href="#section3"> <button type="button" name="button">Otras receta</button> </a>
-</nav>
+  <a href="#ingredientes"> <button type="button" name="button">Ingredientes</button> </a>
+  <a href="#Preparacion"> <button type="button" name="button">Preparacion</button> </a>
+   <a href="#otras recetas"> <button type="button" name="button">Otras receta</button> </a>
 
-<section id="section1">
+</nav>
+ <button id="toggle-oscuro" type="button">Modo oscuro</button>
+
+<img class="imagendaigual" src="imagenes/medialunaa.jpeg" alt="no disponible">
+
+<section class="section1"  id="ingredientes">
   <h2 class="Ingredientes">Ingredientes</h2>
   <ul>
     <li>1/2 Kg de harina 0000</li>
@@ -47,7 +50,7 @@
 </section>
   <br>
 
-<section id="section2">
+<section class="section1" id="Preparacion">
 
   <h2 class="Preparacion">Preparacion</h2>
   <ol>
@@ -64,16 +67,10 @@
 <li>Hacer el almíbar: Calienta partes iguales de azúcar y agua hasta disolver el azúcar; deja hervir suave de 3 a 4 minutos.</li>
 <li>Terminar: Al sacar las medialunas del horno, pínchalas suavemente con un escarbadientes y pincélalas con el almíbar.</li>
   </ol>
+
 </section>
 
-
-
-
-
-
-
-
-  <img src="https://laopinionaustral.com.ar/media/uploads/2023/08/receta-medialunas-de-manteca-1-728x479.webp" alt="Imagen no disponible"><br>
+  <img class="imagendaigual"src="https://laopinionaustral.com.ar/media/uploads/2023/08/receta-medialunas-de-manteca-1-728x479.webp" alt="Imagen no disponible"><br>
 
   <iframe width="560" height="315" src="https://www.youtube.com/embed/N_PcT2diLcM?si=3fgBFyPksU9JZbxu" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
   <br>
@@ -83,25 +80,75 @@
 </audio>
 <br>
 
-<section id="section3">
 
-  <p>Les dejo otras resetas que podrian interesarles tambien.</p>
-  <br>
-  <a target="_blank" href="https://cookpad.com/ar/recetas/26693688?ref=search&search_term=facturas+dulces+con+harina+comun">Vigilantes con Crema Pastelera</a>
-  <br>
-  <a target="_blank" href="https://cookpad.com/ar/recetas/26647450?ref=search&search_term=facturas+dulces+con+harina+comun">Tortitas negras</a>
-  <br>
-  <a target="_blank" href="https://cookpad.com/ar/recetas/25806974?ref=search&search_term=facturas">Cañoncitos de Dulce de Leche y Crema Pastelera</a>
-  <br>
-  <a target="_blank" href="https://cookpad.com/ar/recetas/25370873?ref=search&search_term=bola+de+fraile">Bolitas de Fraile</a>
+
+<section class="section1 recetas" id="otras recetas">
+
+  <div class="container">
+
+    <div class="row">
+      <div class="col-12">
+        <p>Les dejo otras resetas que podrian interesarles tambien.</p>
+      </div>
+    </div>
+
+    <div class="row">
+
+      <div class="col-12 md:col-6">
+        <section class="card" style="max-width: 320px">
+          <img src="imagenes/vigilantes.png" class="card-img-top" alt="Vigilantes con Crema Pastelera">
+          <div class="card-body">
+            <h4 class="card-title">Vigilantes con Crema Pastelera</h4>
+            <p class="card-text">Facturas clásicas rellenas de crema pastelera, ideales para la merienda.</p>
+            <a target="_blank" href="https://cookpad.com/ar/recetas/26693688?ref=search&search_term=facturas+dulces+con+harina+comun"><button type="button">Ver receta</button></a>
+          </div>
+        </section>
+      </div>
+
+      <div class="col-12 md:col-6">
+        <section class="card" style="max-width: 320px">
+          <img src="imagenes/tortitanegra.png" class="card-img-top" alt="Tortitas negras">
+          <div class="card-body">
+            <h4 class="card-title">Tortitas negras</h4>
+            <p class="card-text">Las tortitas de siempre, perfectas para acompañar el mate.</p>
+            <a target="_blank" href="https://cookpad.com/ar/recetas/26647450?ref=search&search_term=facturas+dulces+con+harina+comun"><button type="button">Ver receta</button></a>
+          </div>
+        </section>
+      </div>
+
+      <div class="col-12 md:col-6">
+        <section class="card" style="max-width: 320px">
+          <img src="imagenes/cañoncito.png" class="card-img-top" alt="Cañoncitos de Dulce de Leche y Crema Pastelera">
+          <div class="card-body">
+            <h4 class="card-title">Cañoncitos de Dulce de Leche y Crema Pastelera</h4>
+            <p class="card-text">Cañoncitos crocantes rellenos de dulce de leche y crema pastelera.</p>
+            <a target="_blank" href="https://cookpad.com/ar/recetas/25806974?ref=search&search_term=facturas"><button type="button">Ver receta</button></a>
+          </div>
+        </section>
+      </div>
+
+      <div class="col-12 md:col-6">
+        <section class="card" style="max-width: 320px">
+          <img src="imagenes/bolitadefraile.png" class="card-img-top" alt="Bolitas de Fraile">
+          <div class="card-body">
+            <h4 class="card-title">Bolitas de Fraile</h4>
+            <p class="card-text">Bolitas de fraile fritas y esponjosas, un clásico de panadería.</p>
+            <a target="_blank" href="https://cookpad.com/ar/recetas/25370873?ref=search&search_term=bola+de+fraile"><button type="button">Ver receta</button></a>
+          </div>
+        </section>
+      </div>
+
+    </div>
+
+  </div>
 
 </section>
 
 
 
-<footer>
+<footer class="section1" >
 
-  <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d210147.4749631364!2d-58.59811076753555!3d-34.61543035112156!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1ses!2sar!4v1790863977567!5m2!1ses!2sar" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d240557.49654185583!2d16.140599343046606!3d48.22953394571164!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x476d079e5136ca9f%3A0xfdc2e58a51a25b46!2sViena%2C%20Austria!5e0!3m2!1ses!2sar!4v1796932196006!5m2!1ses!2sar" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
 
 <div class="redes sociales">
 
@@ -113,8 +160,30 @@
 
 <h3>Web Master: Samuel Falcon </h3>
 
+<button  onclick="bienvenida()"  type="button" name="button">info</button>
 
 </footer>
+<br>
+
+<a href="#inicio"> <button  type="button" name="button">ir al inicio</button> </a>
+
+
+
+
+
+
+
+
+
+
+
+
+
+<script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
+
+<script src="./js/script.js">
+
+</script>
 
   </body>
 

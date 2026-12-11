@@ -1,0 +1,281 @@
+@import url('https://fonts.googleapis.com/css2?family=Galindo&family=Peralta&display=swap');
+
+/* ===== Colores (modo claro) ===== */
+:root {
+  --celeste: #d9ecf7;
+  --fondo: #fffaf0;
+  --texto: #3a2415;
+  --marron: #9a5b0c;
+  --crema: #fdeccd;
+  --dorado: #d99a2b;
+  --enlace: #1f5f8b;
+  --hover-texto: #DEA045;
+  --hover-fondo: #AB926D;
+}
+
+/* ===== Colores (modo oscuro) ===== */
+html.oscuro {
+  --celeste: #1b1410;
+  --fondo: #2a1d14;
+  --texto: #f5e6d3;
+  --marron: #f0b45a;
+  --crema: #3d2a1b;
+  --dorado: #d99a2b;
+  --enlace: #8ec9ee;
+  --hover-texto: #2a1d14;
+  --hover-fondo: #d99a2b;
+}
+
+html {
+  background-color: var(--celeste);
+}
+
+body {
+  background-color: var(--fondo);
+  max-width: 830px;
+  margin: 24px auto;
+  padding: 24px 32px 40px;
+  border-radius: 12px;
+  border-top: 8px solid var(--dorado);
+
+  color: var(--texto);
+
+  font-family: "Trebuchet MS", Verdana, sans-serif;
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+h1,
+h2 {
+  text-decoration: underline;
+  text-decoration-thickness: 3px;
+  text-underline-offset: 6px;
+}
+
+h1 {
+  font-size: 46px;
+  color: var(--texto);
+  text-decoration-color: var(--dorado);
+  text-transform: capitalize;
+  margin-top: 8px;
+}
+
+h2 {
+  font-size: 30px;
+  text-align: left;
+  margin-top: 32px;
+}
+
+.Ingredientes {
+  color: var(--marron);
+  text-decoration-color: var(--marron);
+  text-align: center;
+}
+
+.Preparacion {
+  color: var(--marron);
+  text-decoration-color: var(--marron);
+  text-align: center;
+}
+
+ul {
+  font-size: 19px;
+  text-align: left;
+  background-color: var(--crema);
+  padding: 16px 16px 16px 44px;
+  border-radius: 8px;
+}
+
+ol {
+  font-size: 19px;
+  text-align: center;
+  background-color: var(--crema);
+  padding: 16px 16px 16px 44px;
+  border-radius: 8px;
+}
+
+ol li {
+  margin-bottom: 14px;
+}
+
+.section1 {
+  font-family: "Galindo", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+img.imagendaigual {
+  display: block;
+  width: 480px;
+  height: 316px;
+  max-width: 100%;
+  object-fit: cover;
+  margin: 24px auto;
+  border: 6px solid var(--dorado);
+  border-radius: 10px;
+}
+
+audio {
+  display: block;
+  margin: 0 auto;
+}
+
+iframe {
+  display: block;
+  max-width: 100%;
+  margin: 12px auto;
+  border-radius: 8px;
+}
+
+p {
+  font-size: 20px;
+  color: var(--texto);
+  text-align: center;
+  margin-top: 32px;
+}
+
+a {
+  display: inline-block;
+  font-size: 18px;
+  color: var(--enlace);
+  text-align: center;
+  margin: 4px 0;
+}
+
+a:hover {
+  color: var(--marron);
+}
+
+body > a {
+  display: block;
+  text-align: center;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.logoymas {
+  width: 50px;
+  height: 50px;
+  margin: 0;
+  border: 1px solid var(--dorado);
+  flex-shrink: 0;
+  border-radius: 50%;
+}
+
+header > img.logoymas:first-child {
+  width: 70px;
+  height: 70px;
+}
+
+.redessociales {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-left: auto;
+}
+
+nav {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 20px;
+}
+
+button {
+  color: var(--marron);
+  background-color: var(--crema);
+  border-radius: 18px;
+  padding: 10px 18px;
+  border-color: var(--marron);
+  font-family: "Galindo", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+button:hover {
+  color: var(--hover-texto);
+  background-color: var(--hover-fondo);
+}
+
+footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  flex-wrap: wrap;
+  margin-top: 32px;
+  background-color: var(--celeste);
+  padding: 24px;
+  border-radius: 12px;
+}
+
+footer iframe {
+  flex: 1 1 320px;
+  width: auto;
+  min-width: 0;
+  height: 300px;
+  margin: 0;
+}
+
+.redes.sociales {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* ===== Sección "otras recetas" ===== */
+.recetas .row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 24px;
+  margin: 0;
+}
+
+.recetas .row > div {
+  flex: 0 1 320px;
+  width: 320px;
+  max-width: 100%;
+  padding: 0;
+}
+
+.recetas .card {
+  background-color: var(--crema);
+  border: 2px solid var(--dorado);
+  border-radius: 12px;
+  overflow: hidden;
+  height: 100%;
+  margin: 0 auto;
+}
+
+.recetas .card-img-top {
+  width: 100%;
+  height: 200px;
+  margin: 0;
+  border: 0;
+  border-radius: 0;
+  object-fit: cover;
+}
+
+.recetas .card-body {
+  padding: 16px;
+  text-align: center;
+}
+
+.recetas .card-title {
+  font-size: 22px;
+  color: var(--marron);
+  margin: 0 0 8px;
+}
+
+.recetas .card-text {
+  font-size: 16px;
+  margin: 0 0 16px;
+}
